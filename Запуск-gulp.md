@@ -15,8 +15,11 @@
 `npm install`
 
 потом перенести тему обратно, будут появляться ошибки линковки, их нужно игнорировать
-cd /tmp/
-mv /tmp/giger /var/www/giger/wp-content/themes/
-cd /var/www/giger/wp-content/themes/giger
+
+`cd /tmp/`
+
+`mv /tmp/giger /var/www/giger/wp-content/themes/`
+
+`cd /var/www/giger/wp-content/themes/giger`
 
 После этого можно запускать разные команды gulp.
