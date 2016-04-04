@@ -1,13 +1,18 @@
 Если Vagrant и giger установлены на Windows, то установка зависимостей гигера через gulp и npm невозможно из-за отсутствия поддержки симлинков в NTFS. Чтобы обойти это ограничение можно так:
 
 Нужно перенести папку темы в папку tmp
-mv /var/www/giger/wp-content/themes/giger /tmp/
-cd /tmp/giger/
+
+`mv /var/www/giger/wp-content/themes/giger /tmp/`
+
+`cd /tmp/giger/`
 
 установить зависимости:
-bower install
-gulp install
-npm install
+
+`bower install`
+
+`gulp install`
+
+`npm install`
 
 потом перенести тему обратно, будут появляться ошибки линковки, их нужно игнорировать
 cd /tmp/
